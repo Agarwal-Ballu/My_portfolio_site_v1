@@ -124,7 +124,7 @@ export function Hero() {
             GitHub
           </motion.a>
           <motion.a
-            href="www.linkedin.com/in/balram-agarwal-4aba64353"
+            href="https://www.linkedin.com/in/balram-agarwal-4aba64353"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05, boxShadow: '0 0 20px rgba(6, 182, 212, 0.5)' }}

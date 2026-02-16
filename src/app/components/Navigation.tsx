@@ -10,6 +10,7 @@ const navItems = [
   { name: 'Education', href: '#education' },
   { name: 'Certifications', href: '#certifications' },
   { name: 'Activities', href: '#activities' },
+  { name: 'Contact', href: '#contact' },
 ];
 
 export function Navigation() {

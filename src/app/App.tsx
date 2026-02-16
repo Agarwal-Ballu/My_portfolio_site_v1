@@ -8,6 +8,7 @@ import { Education } from './components/Education';
 import { Certifications } from './components/Certifications';
 import { Activities } from './components/Activities';
 import { Footer } from './components/Footer';
+import { Contact } from './components/Contact';
 
 export default function App() {
   return (
@@ -34,6 +35,7 @@ export default function App() {
           <Education />
           <Certifications />
           <Activities />
+          <Contact />
         </main>
 
         <Footer />
